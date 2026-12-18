@@ -1,0 +1,342 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Brightside Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Flyers, menus and social media posts for small businesses. Fast delivery and 2 free revisions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;125,800;125,900&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: brand navy + sunny yellow kept from the existing portfolio. Hero with a fanned stack of the three samples, then services, work, process, prices, contact. */
+:root {
+  --bg: #fbfaf5;
+  --surface: #ffffff;
+  --ink: #0f1f3d;
+  --muted: #55607a;
+  --line: #e3e2d9;
+  --sun: #ffd23f;
+  --sun-ink: #0f1f3d;
+  --navy-band: #0f1f3d;
+  --on-band: #f6f4ea;
+  --shadow: 0 18px 40px -18px rgba(15, 31, 61, .35);
+  --font-display: "Archivo", "Arial Black", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1428; --surface: #13203b; --ink: #eef0f6; --muted: #a5aec4; --line: #24324f;
+    --sun: #ffd23f; --sun-ink: #0f1f3d; --navy-band: #13203b; --on-band: #eef0f6;
+    --shadow: 0 18px 40px -18px rgba(0, 0, 0, .7); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1428; --surface: #13203b; --ink: #eef0f6; --muted: #a5aec4; --line: #24324f;
+  --sun: #ffd23f; --sun-ink: #0f1f3d; --navy-band: #13203b; --on-band: #eef0f6;
+  --shadow: 0 18px 40px -18px rgba(0, 0, 0, .7); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+.in {
+  max-width: 1080px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: var(--font-display); margin: 0; text-wrap: balance; line-height: 1.02; }
+h2 { font-size: clamp(1.9rem, 4.6vw, 2.8rem); font-weight: 800; font-stretch: 125%; letter-spacing: -0.01em; }
+p { margin: 0; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+section { padding-block: clamp(56px, 9vw, 96px); }
+.sec-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 36px; max-width: 640px; }
+.sec-head p { color: var(--muted); }
+a { color: inherit; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; text-decoration: none; cursor: pointer;
+  font: 700 16px/1 var(--font-body); padding: 16px 24px; border-radius: 999px; border: 2px solid transparent;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.btn-sun { background: var(--sun); color: var(--sun-ink); box-shadow: 0 4px 0 0 var(--ink); }
+.btn-sun:hover { transform: translateY(-2px); box-shadow: 0 6px 0 0 var(--ink); }
+.btn-line { background: transparent; color: var(--ink); border-color: var(--ink); }
+.btn:focus-visible, button:focus-visible, .work-card:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+
+/* Nav */
+nav { padding-block: 18px; }
+nav .in { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.logo { font-family: var(--font-display); font-weight: 900; font-stretch: 125%; font-size: 18px; letter-spacing: .02em; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.sunmark { width: 22px; height: 22px; border-radius: 50%; background: var(--sun); box-shadow: inset -4px -4px 0 rgba(15,31,61,.12); flex: none; }
+nav .links { display: flex; gap: 22px; font-weight: 600; font-size: 15px; }
+nav .links a { text-decoration: none; color: var(--muted); }
+nav .links a:hover { color: var(--ink); }
+@media (max-width: 640px) { nav .links { display: none; } }
+
+/* Hero */
+.hero .in { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; padding-block: 28px 72px; }
+@media (max-width: 860px) { .hero .in { grid-template-columns: 1fr; gap: 48px; } }
+.hero-copy { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+.hero h1 { font-size: clamp(2.7rem, 7.4vw, 5rem); font-weight: 900; font-stretch: 125%; letter-spacing: -0.02em; }
+.hero h1 .look { position: relative; white-space: nowrap; z-index: 0; }
+.hero h1 .look::after { content: ""; position: absolute; left: -2%; right: -2%; bottom: .06em; height: .32em; background: var(--sun); z-index: -1; border-radius: 3px; transform: skewX(-8deg); }
+.hero .lede { font-size: 1.15rem; color: var(--muted); max-width: 46ch; }
+.hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.promise { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; font-weight: 600; }
+.promise span { display: inline-flex; align-items: center; gap: 7px; }
+.promise span::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 2px var(--ink); }
+
+.stack { position: relative; height: clamp(360px, 46vw, 500px); max-width: 520px; width: 100%; justify-self: center; }
+.stack img { position: absolute; width: 56%; border-radius: 14px; box-shadow: var(--shadow); border: 4px solid var(--surface); transition: transform .35s ease; }
+.stack .s1 { left: 0; top: 10%; transform: rotate(-9deg); }
+.stack .s2 { left: 22%; top: 0; z-index: 2; transform: rotate(1deg); }
+.stack .s3 { right: 0; top: 14%; z-index: 1; transform: rotate(9deg); }
+.stack:hover .s1 { transform: rotate(-13deg) translateX(-12px); }
+.stack:hover .s3 { transform: rotate(13deg) translateX(12px); }
+
+/* Services */
+.services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+@media (max-width: 860px) { .services { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 460px) { .services { grid-template-columns: 1fr; } }
+.svc { background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+.svc svg { width: 34px; height: 34px; }
+.svc h3 { font-size: 1.15rem; font-weight: 800; font-stretch: 112%; }
+.svc p { color: var(--muted); font-size: 15px; }
+
+/* Work */
+.work { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: start; }
+@media (max-width: 860px) { .work { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .work { grid-template-columns: 1fr; } }
+.work-card { all: unset; cursor: zoom-in; display: flex; flex-direction: column; gap: 12px; }
+.work-card .frame { background: var(--surface); border-radius: 14px; overflow: hidden; border: 1.5px solid var(--line); transition: transform .2s ease, box-shadow .2s ease; }
+.work-card:hover .frame { transform: translateY(-4px); box-shadow: var(--shadow); }
+.work-card img { display: block; width: 100%; height: auto; }
+.work-card .cap { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.work-card .cap b { font-weight: 700; }
+.work-card .cap span { font-size: 13px; color: var(--muted); }
+.note { margin-top: 18px; font-size: 13px; color: var(--muted); }
+
+/* Process */
+.band { background: var(--navy-band); color: var(--on-band); }
+.band .eyebrow, .band .sec-head p { color: color-mix(in srgb, var(--on-band) 70%, transparent); }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: s; }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 460px) { .steps { grid-template-columns: 1fr; } }
+.steps li { counter-increment: s; display: flex; flex-direction: column; gap: 8px; padding-top: 18px; border-top: 2px solid color-mix(in srgb, var(--on-band) 25%, transparent); }
+.steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 900; font-size: 2.4rem; line-height: 1; color: var(--sun); }
+.steps h3 { font-size: 1.1rem; font-weight: 800; font-stretch: 112%; }
+.steps p { font-size: 15px; color: color-mix(in srgb, var(--on-band) 75%, transparent); }
+
+/* Prices */
+.prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; }
+@media (max-width: 860px) { .prices { grid-template-columns: 1fr; max-width: 480px; } }
+.plan { background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 14px; }
+.plan.best { border: 2px solid var(--ink); box-shadow: 6px 6px 0 0 var(--sun); }
+.plan .tag { align-self: flex-start; background: var(--sun); color: var(--sun-ink); font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; letter-spacing: .04em; }
+.plan h3 { font-size: 1.25rem; font-weight: 800; font-stretch: 112%; }
+.price { font-family: var(--font-display); font-weight: 900; font-size: 2.8rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.price small { font-family: var(--font-body); font-size: 15px; font-weight: 500; color: var(--muted); }
+.plan ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 15px; flex: 1; }
+.plan li { display: flex; gap: 10px; }
+.plan li::before { content: "✓"; font-weight: 800; color: var(--ink); background: var(--sun); width: 20px; height: 20px; border-radius: 50%; font-size: 12px; display: grid; place-items: center; flex: none; margin-top: 2px; color: var(--sun-ink); }
+.plan .btn { justify-content: center; }
+
+/* Contact */
+.contact { background: var(--sun); color: var(--sun-ink); border-radius: 28px; padding: clamp(32px, 6vw, 64px); display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+@media (max-width: 760px) { .contact { grid-template-columns: 1fr; } }
+.contact h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.contact p { font-size: 1.05rem; margin-top: 14px; max-width: 44ch; }
+.mailbox { background: #fffdf3; border: 2px solid #0f1f3d; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 12px; min-width: 0; color: #0f1f3d; }
+.mailbox .addr { font-weight: 700; font-size: 1.05rem; word-break: break-all; user-select: all; }
+.mailbox .row { display: flex; gap: 10px; flex-wrap: wrap; }
+.mailbox .btn { padding: 12px 18px; font-size: 15px; }
+.btn-navy { background: #0f1f3d; color: #fffdf3; }
+.btn-ghost-navy { background: transparent; color: #0f1f3d; border-color: #0f1f3d; }
+.mailbox .hint { font-size: 13px; color: #3b4660; }
+
+footer { padding-block: 36px 48px; color: var(--muted); font-size: 14px; }
+footer .in { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* Lightbox */
+dialog { border: 0; padding: 0; background: transparent; max-width: min(92vw, 720px); max-height: 92vh; }
+dialog::backdrop { background: rgba(8, 14, 28, .82); }
+dialog img { display: block; max-width: 100%; max-height: 86vh; width: auto; border-radius: 12px; margin: 0 auto; }
+dialog .close { position: absolute; top: 8px; right: 8px; background: var(--sun); color: var(--sun-ink); border: 0; width: 40px; height: 40px; border-radius: 50%; font-size: 22px; font-weight: 700; cursor: pointer; }
+dialog p { color: #fff; text-align: center; margin-top: 10px; font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top"><span class="sunmark" aria-hidden="true"></span>BRIGHTSIDE STUDIO</a>
+    <div class="links"><a href="#work">Work</a><a href="#how">How it works</a><a href="#prices">Prices</a><a href="#contact">Contact</a></div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="in">
+    <div class="hero-copy">
+      <div class="eyebrow">Flyers · Menus · Social posts</div>
+      <h1>Designs that make small businesses <span class="look">look big.</span></h1>
+      <p class="lede">Clean, eye-catching flyers, menus and Instagram posts for cafés, shops, gyms, salons and home businesses. Fast delivery, and 2 free revisions on every order.</p>
+      <div class="ctas">
+        <a class="btn btn-sun" href="#contact">Order a design →</a>
+        <a class="btn btn-line" href="#work">See my work</a>
+      </div>
+      <div class="promise"><span>Fast delivery</span><span>2 free revisions</span><span>Print-ready files</span></div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <img class="s1" src="img/flyer.jpg" alt="">
+      <img class="s2" src="img/menu.jpg" alt="">
+      <img class="s3" src="img/gym.jpg" alt="">
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="in">
+    <div class="sec-head">
+      <div class="eyebrow">What I make</div>
+      <h2>Everything your business needs to look good.</h2>
+    </div>
+    <div class="services">
+      <div class="svc">
+        <svg viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect x="7" y="3" width="20" height="28" rx="3" fill="var(--sun)" stroke="var(--ink)" stroke-width="2"/><path d="M11 10h12M11 15h8" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3>Flyers &amp; posters</h3>
+        <p>Grand openings, sales, events. Made to be read in five seconds.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect x="5" y="4" width="24" height="26" rx="3" fill="var(--sun)" stroke="var(--ink)" stroke-width="2"/><path d="M10 11h9M10 16h9M10 21h9M23 11h1M23 16h1M23 21h1" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3>Menus &amp; price lists</h3>
+        <p>For cafés, restaurants, salons and anyone with a list of prices.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect x="5" y="5" width="24" height="24" rx="7" fill="var(--sun)" stroke="var(--ink)" stroke-width="2"/><circle cx="17" cy="17" r="5" stroke="var(--ink)" stroke-width="2"/><circle cx="24" cy="10" r="1.5" fill="var(--ink)"/></svg>
+        <h3>Instagram &amp; Facebook posts</h3>
+        <p>Offers, announcements and product posts sized for each platform.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect x="4" y="7" width="26" height="23" rx="3" fill="var(--sun)" stroke="var(--ink)" stroke-width="2"/><path d="M4 13h26M11 4v6M23 4v6" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3>2-week social packages</h3>
+        <p>6 posts over two weeks with captions, perfect for a launch, sale or event.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="in">
+    <div class="sec-head">
+      <div class="eyebrow">Recent work</div>
+      <h2>Three businesses, three styles.</h2>
+      <p>Tap any design to see it full size.</p>
+    </div>
+    <div class="work">
+      <button class="work-card" type="button" data-src="img/menu.jpg" data-cap="Café menu · Bean There">
+        <div class="frame"><img src="img/menu.jpg" alt="One-page café menu for Bean There, with drinks and pastries in green and sand tones" loading="lazy" width="900" height="1272"></div>
+        <div class="cap"><b>Café menu · Bean There</b><span>Print menu</span></div>
+      </button>
+      <button class="work-card" type="button" data-src="img/gym.jpg" data-cap="Instagram post · IronCore Fitness">
+        <div class="frame"><img src="img/gym.jpg" alt="Black and orange Instagram post for IronCore Fitness offering 30% off memberships" loading="lazy" width="900" height="1125"></div>
+        <div class="cap"><b>Instagram post · IronCore Fitness</b><span>Social media</span></div>
+      </button>
+      <button class="work-card" type="button" data-src="img/flyer.jpg" data-cap="Grand opening flyer · Charge &amp; Co.">
+        <div class="frame"><img src="img/flyer.jpg" alt="Teal and yellow grand opening flyer for the Charge &amp; Co. phone accessories shop" loading="lazy" width="900" height="1272"></div>
+        <div class="cap"><b>Grand opening flyer · Charge &amp; Co.</b><span>Flyer</span></div>
+      </button>
+    </div>
+    <p class="note">These are concept designs made to show my style. Your business could be next.</p>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sec-head">
+      <div class="eyebrow">How it works</div>
+      <h2>From message to finished design in four steps.</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Tell me what you need</h3><p>Send your business name, the text or prices, and your logo if you have one.</p></li>
+      <li><h3>Pay half to start</h3><p>You pay 50% to begin. The rest is due when you're happy.</p></li>
+      <li><h3>Get your design</h3><p>I send your draft. Two rounds of changes are included, so it ends up exactly right.</p></li>
+      <li><h3>Pay the rest and download</h3><p>Once you're happy, you pay the rest and get print-ready PDF and PNG files.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="in">
+    <div class="sec-head">
+      <div class="eyebrow">Prices</div>
+      <h2>Simple prices. No surprises.</h2>
+    </div>
+    <div class="prices">
+      <div class="plan">
+        <h3>Starter</h3>
+        <div class="price">$15 <small>from</small></div>
+        <ul><li>1 flyer or 1 social post</li><li>2 free revisions</li><li>PNG + PDF files</li></ul>
+        <a class="btn btn-line" href="#contact">Start with one design</a>
+      </div>
+      <div class="plan best">
+        <span class="tag">Most popular</span>
+        <h3>Standard</h3>
+        <div class="price">$40</div>
+        <ul><li>1 menu or price list</li><li>+ 3 matching social posts</li><li>2 free revisions</li><li>Print-ready files</li></ul>
+        <a class="btn btn-sun" href="#contact">Get the Standard pack</a>
+      </div>
+      <div class="plan">
+        <h3>2-Week Boost</h3>
+        <div class="price">$40 <small>/ 2 weeks</small></div>
+        <ul><li>6 social posts (3 a week)</li><li>Captions written for you</li><li>Matching style every post</li></ul>
+        <a class="btn btn-line" href="#contact">Boost my page</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="in">
+    <div class="contact">
+      <div>
+        <h2>Ready to order?</h2>
+        <p>Email me your business name and what you need. I'll reply with the price and when it will be ready.</p>
+      </div>
+      <div class="mailbox">
+        <div class="eyebrow" style="color:#3b4660">Email</div>
+        <div class="addr" id="addr">mohd.aym.23611@gmail.com</div>
+        <div class="row">
+          <a class="btn btn-navy" href="mailto:mohd.aym.23611@gmail.com?subject=Design%20order">Email me</a>
+          <button class="btn btn-ghost-navy" type="button" id="copyBtn">Copy address</button>
+        </div>
+        <div class="hint" id="copyHint">If the button doesn't open your email app, copy the address.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="in"><span>© 2026 Brightside Studio</span><span>Flyers · Menus · Social posts</span></div>
+</footer>
+
+<dialog id="lb">
+  <button class="close" type="button" aria-label="Close">×</button>
+  <img id="lbImg" src="" alt="">
+  <p id="lbCap"></p>
+</dialog>
+
+<script>
+const lb = document.getElementById("lb");
+document.querySelectorAll(".work-card").forEach(c => c.addEventListener("click", () => {
+  document.getElementById("lbImg").src = c.dataset.src;
+  document.getElementById("lbImg").alt = c.dataset.cap;
+  document.getElementById("lbCap").textContent = c.dataset.cap;
+  lb.showModal();
+}));
+lb.querySelector(".close").addEventListener("click", () => lb.close());
+lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+
+document.getElementById("copyBtn").addEventListener("click", e => {
+  const b = e.currentTarget, addr = document.getElementById("addr");
+  const done = t => { b.textContent = t; setTimeout(() => b.textContent = "Copy address", 1800); };
+  const sel = () => { const r = document.createRange(); r.selectNodeContents(addr); const s = getSelection(); s.removeAllRanges(); s.addRange(r); done("Selected, press copy"); };
+  try { navigator.clipboard.writeText(addr.textContent.trim()).then(() => done("Copied ✓"), sel); } catch (err) { sel(); }
+});
+</script>
+
+</body></html>
